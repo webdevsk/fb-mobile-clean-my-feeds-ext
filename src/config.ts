@@ -33,13 +33,13 @@ export const navBarSelector = "[role='tablist']"
  * aria-label of the main navigation bar buttons. The active one should have the attribute aria-selected="true"
  */
 export const ariaLabelOfNavBarButtons = {
-	feed: "feed",
-	friends: "friends",
-	messages: "messages",
-	videos: "videos",
-	notifications: "notifications",
-	marketplace: "marketplace",
-} as const
+	feed: ["feed", "Home feed"],
+	friends: ["friends", "Friends"],
+	messages: ["messages", "Messages"],
+	videos: ["videos", "Reels"],
+	notifications: ["notifications", "Notifications"],
+	marketplace: ["marketplace", "Marketplace"],
+}
 /**
  * Main pages based on navigation bar buttons
  */
@@ -48,7 +48,8 @@ export type MainPagesBasedOnNavBarButtons =
 /**
  * pages to run the script on
  */
-export const runScriptOn: MainPagesBasedOnNavBarButtons[] = ["feed"]
+export const runScriptOn: (typeof ariaLabelOfNavBarButtons)[keyof typeof ariaLabelOfNavBarButtons][] =
+	[ariaLabelOfNavBarButtons.feed]
 /**
  * showPlaceholder is whether to show placeholder or not
  */

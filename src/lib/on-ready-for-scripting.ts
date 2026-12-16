@@ -37,7 +37,7 @@ export const onReadyForScripting = async (
 			console.log("Current page: ", getCurrentPage())
 		}
 		// Terminate if we are not on the target pages
-		if (!runScriptOn.some(page => getCurrentPage() === page)) {
+		if (!runScriptOn.some(page => page.includes(getCurrentPage()))) {
 			if (devMode) console.log("Not on target pages. Terminating...")
 			return () => null
 		}

@@ -8,7 +8,7 @@ import { registerAutoReloadAfterIdle } from "@/lib/register-auto-reload-after-id
 import { runFeedsCleaner } from "@/lib/run-feeds-cleaner"
 import { SettingsMenuInjector } from "@/lib/settings-menu-injector"
 import { updateThemeConfigWhenPossible } from "@/lib/updateThemeConfigWhenPossible"
-import { bodyId, devMode } from "../../config"
+import { ariaLabelOfNavBarButtons, bodyId, devMode } from "../../config"
 import { injectPwaManifest } from "@/lib/inject-pwa-manifest"
 import { removeAppInstallPrompt } from "@/lib/remove-app-install-prompt"
 
@@ -37,7 +37,7 @@ export default defineContentScript({
 				...(devMode ? [BlockCounter.getInstance().register()] : []),
 
 				// Inject menu buttons and settingsMenu only if we are on the feed page
-				...(getCurrentPage() === "feed"
+				...(ariaLabelOfNavBarButtons.feed.includes(getCurrentPage())
 					? [
 							// Inject menu buttons [settings, feed]
 							MenuButtonsInjector.getInstance().inject(),
