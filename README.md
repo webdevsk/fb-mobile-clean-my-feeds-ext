@@ -8,12 +8,12 @@
 <table align="center">
   <tbody>
     <tr>
-      <td>
-        Quetta Browser ·
-        <a href="https://play.google.com/store/apps/details?id=net.quetta.browser">Play Store</a> ·
-        <a href="https://www.quetta.net/products/android">Official APK</a>
+    <td>
+        Titanium Browser ·
+        <a href="https://play.google.com/store/apps/details?id=io.github.jqssun.helium">Play Store</a> ·
+        <a href="https://github.com/jqssun/android-titanium-browser/releases">GitHub Releases</a>
         </br>
-        <small>You may have to long press and download the CRX to initiate install</small>
+        <small><b>Recommended</b> | Supports auto update</small>
       </td>
       <td rowspan="2"><a href="https://microsoftedge.microsoft.com/addons/detail/fb-mobile-clean-my-feed/nojdnhmjdlnnaeobhjngehhapjfhpjhi">
 <img width="200" src="src/assets/get-it-from-microsoft-edge.png" alt="Microsoft Edge Addon store link"/>
@@ -21,9 +21,11 @@
     </tr>
     <tr>
       <td>
-        Titanium Browser ·
-        <a href="https://play.google.com/store/apps/details?id=io.github.jqssun.helium">Play Store</a> ·
-        <a href="https://github.com/jqssun/android-titanium-browser/releases">GitHub Releases</a>
+        Quetta Browser ·
+        <a href="https://play.google.com/store/apps/details?id=net.quetta.browser">Play Store</a> ·
+        <a href="https://www.quetta.net/products/android">Official APK</a>
+        </br>
+        <small>You may have to long press and download the CRX to initiate install | No auto update</small>
       </td>
     </tr>
     <tr>
